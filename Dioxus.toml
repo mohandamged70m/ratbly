@@ -1,0 +1,7 @@
+[application]
+name = "tratebly"
+
+[desktop]
+title = "Tratebly — editor test"
+width = 1100
+height = 760
